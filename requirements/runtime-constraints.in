@@ -29,4 +29,4 @@
 # NOTE: bumps the pin below, which previously left the note stating
 # NOTE: a twine requirement that does not exist.
 # Ref: https://github.com/pypa/twine/pull/1180
-packaging >= 26.3
+packaging >= 26.4

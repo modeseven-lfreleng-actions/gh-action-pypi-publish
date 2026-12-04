@@ -28,7 +28,7 @@ email-validator==2.3.0
     # via pydantic
 id==1.6.1
     # via
-    #   -r requirements/runtime.in
+    #   -r runtime.in
     #   sigstore
     #   twine
 idna==3.20
@@ -59,10 +59,10 @@ more-itertools==11.2.1
     #   jaraco-functools
 nh3==0.3.7
     # via readme-renderer
-packaging==26.3
+packaging==26.4
     # via
-    #   -c requirements/runtime-constraints.in
-    #   -r requirements/runtime.in
+    #   -c runtime-constraints.in
+    #   -r runtime.in
     #   pypi-attestations
     #   twine
 platformdirs==4.14.5
@@ -84,12 +84,12 @@ pygments==2.21.0
 pyjwt==2.15.1
     # via sigstore
 pypi-attestations==0.0.31
-    # via -r requirements/runtime.in
+    # via -r runtime.in
 readme-renderer==46.0
     # via twine
 requests==2.34.2
     # via
-    #   -r requirements/runtime.in
+    #   -r runtime.in
     #   pypi-attestations
     #   requests-toolbelt
     #   sigstore
@@ -114,7 +114,7 @@ securesystemslib==1.6.0
     # via tuf
 sigstore==4.5.1
     # via
-    #   -r requirements/runtime.in
+    #   -r runtime.in
     #   pypi-attestations
 sigstore-models==0.0.6
     # via
@@ -125,7 +125,7 @@ sigstore-rekor-types==0.0.18
 tuf==7.0.1
     # via sigstore
 twine==7.0.0
-    # via -r requirements/runtime.in
+    # via -r runtime.in
 typing-extensions==4.16.0
     # via
     #   pydantic
