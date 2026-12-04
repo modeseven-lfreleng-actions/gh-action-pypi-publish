@@ -21,7 +21,7 @@ id ~= 1.0
 requests >= 2.34.2
 
 # NOTE: Used to generate attestations.
-pypi-attestations ~= 0.0.29
+pypi-attestations ~= 0.0.32
 sigstore >= 4.5.1
 
 # NOTE: Used to detect the PyPI package name from the distribution files
