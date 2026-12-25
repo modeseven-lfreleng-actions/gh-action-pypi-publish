@@ -24,6 +24,6 @@ jobs:
   verify:
     name: 'Check SHA pinned actions'
     # yamllint disable-line rule:line-length
-    uses: lfit/releng-reusable-workflows/.github/workflows/reuse-verify-github-actions.yaml@e3bb02dd0d2e5027cde63732fe00f591d6ecec03  # v0.11.0
+    uses: lfit/releng-reusable-workflows/.github/workflows/reuse-verify-github-actions.yaml@9ac4c7573b04aed4389533c157d6d92c1f789b39  # v0.13.1
     permissions:
       contents: read
